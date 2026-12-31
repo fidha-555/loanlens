@@ -1,0 +1,6 @@
+Model,CV F0.5,Train accuracy,Test accuracy,Precision,Recall,F1,Best settings
+Baseline (majority class),0.6731,0.6223,0.6218,0.6218,1.0,0.7668,{}
+Logistic Regression,0.9469,0.9376,0.9403,0.9494,0.9548,0.9521,{'C': 1}
+Decision Tree,0.9992,1.0,1.0,1.0,1.0,1.0,"{'max_depth': 5, 'min_samples_leaf': 1}"
+SVM,0.9638,0.969,0.9567,0.9574,0.9736,0.9655,"{'C': 1, 'kernel': 'rbf'}"
+KNN,0.9386,0.9476,0.9415,0.9365,0.9718,0.9538,{'n_neighbors': 21}
